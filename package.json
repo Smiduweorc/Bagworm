@@ -10,9 +10,9 @@
     "changelog:unreleased": "git-cliff --unreleased --prepend CHANGELOG.md"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.1.0",
-    "@commitlint/config-conventional": "^21.1.0",
-    "git-cliff": "^2.13.1",
-    "lefthook": "^2.1.9"
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "git-cliff": "^2.14.2",
+    "lefthook": "^2.3.3"
   }
 }
