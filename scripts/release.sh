@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Cuts a release: checks, changelog, release commit, annotated tag. Pushes
-# nothing unless PUSH=1. GoReleaser is run by hand on the pushed tag.
+# nothing unless PUSH=1. Pushing the tag runs .github/workflows/release.yml.
 #
 #   scripts/release.sh v1.2.3
 #   scripts/release.sh patch|minor|major

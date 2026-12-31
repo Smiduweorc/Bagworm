@@ -41,6 +41,13 @@ From a release binary:
 $ curl -sSfL https://raw.githubusercontent.com/Smiduweorc/bagworm/master/install.sh | sh
 ```
 
+Releases after v0.2.1 are attested. To check a downloaded file with the GitHub
+CLI:
+
+```sh
+$ gh attestation verify <file> --repo Smiduweorc/Bagworm
+```
+
 You need podman, docker or nerdctl.
 
 ## Quick start
