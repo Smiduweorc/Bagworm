@@ -188,6 +188,10 @@ In CI, `bagworm trust` approves the config in the checkout being tested:
   Acceptable: bagworm exists to put you in a shell.
 - Rootful podman is untested; v0.1 assumes rootless.
 
+## Security
+
+To report a vulnerability, see [SECURITY.md](./SECURITY.md).
+
 ## License
 
 MIT, see [LICENSE](./LICENSE).
